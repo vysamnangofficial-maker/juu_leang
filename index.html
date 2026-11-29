@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ជំនះឆ្នាំ ២០២៧ ✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff6f8;--card:#ffffffcc;--ink:#3a2433;--mute:#8b6b7b;--a:#ff6b9d;--b:#b57bff;--c:#ffb36b;--line:#f3d5e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#150d17;--card:#241829cc;--ink:#fbeaf1;--mute:#c4a2b4;--line:#3a2740}}
+:root[data-theme="dark"]{--bg:#150d17;--card:#241829cc;--ink:#fbeaf1;--mute:#c4a2b4;--line:#3a2740}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font-family:'Kantumruy Pro','Khmer OS','Noto Sans Khmer',sans-serif;line-height:1.8;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 10% 0%,#ff6b9d33,transparent),radial-gradient(600px 500px at 100% 30%,#b57bff33,transparent),radial-gradient(500px 400px at 0% 90%,#ffb36b2e,transparent);pointer-events:none;z-index:-1}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+nav b{font-family:'Playfair Display',serif;font-style:italic;font-size:1.3rem;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+button{font:inherit;cursor:pointer;border:0}
+.tg{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:6px 14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:24px 0 48px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;text-align:center}}
+.tag{display:inline-block;padding:4px 14px;border-radius:99px;background:linear-gradient(90deg,var(--a),var(--b));color:#fff;font-size:.85rem}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.35;margin:14px 0}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mute)}
+.frame{position:relative;aspect-ratio:4/5;max-width:360px;margin:auto;width:100%;border-radius:200px 200px 28px 28px;padding:6px;background:linear-gradient(160deg,var(--a),var(--b),var(--c));box-shadow:0 20px 60px #ff6b9d55;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.ph{width:100%;height:100%;border-radius:inherit;background:var(--card) center/cover no-repeat;display:grid;place-items:center;text-align:center;color:var(--mute);cursor:pointer;font-size:.9rem;overflow:hidden}
+.ph.has span{display:none}
+section{padding:36px 0}
+h2{font-size:1.6rem;margin-bottom:6px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:6px;background:linear-gradient(90deg,var(--a),var(--b))}
+.card{background:var(--card);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:24px;padding:24px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center;margin:16px 0}
+.cd div{background:linear-gradient(160deg,#ff6b9d22,#b57bff22);border-radius:18px;padding:14px 4px}
+.cd b{display:block;font-size:2rem;font-weight:700}
+.cd small{color:var(--mute)}
+input[type=date]{font:inherit;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}}
+.g{aspect-ratio:1;border-radius:20px;border:2px dashed var(--line);transition:.3s}
+.g:hover{transform:scale(1.04) rotate(-1deg)}
+.g .ph{border-radius:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:720px){.two{grid-template-columns:1fr}}
+.quote{font-size:1.25rem;min-height:5.5em;display:grid;place-items:center;text-align:center;padding:8px}
+.btn{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border-radius:99px;padding:10px 22px;font-weight:600;box-shadow:0 8px 24px #ff6b9d55;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.todo{list-style:none;padding:0}
+.todo li{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+.todo li.d span{text-decoration:line-through;color:var(--mute)}
+.todo i{width:22px;height:22px;border-radius:50%;border:2px solid var(--a);display:grid;place-items:center;font-style:normal;color:#fff;font-size:.8rem;flex:none}
+.todo li.d i{background:var(--a)}
+.bar{height:10px;border-radius:10px;background:var(--line);overflow:hidden;margin-top:12px}
+.bar div{height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));transition:width .5s}
+footer{text-align:center;color:var(--mute);padding:40px 0 60px}
+.fl{position:fixed;bottom:-30px;pointer-events:none;animation:up linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+[contenteditable]:focus{outline:2px dashed var(--a);outline-offset:4px;border-radius:8px}
+.orb{position:fixed;border-radius:50%;filter:blur(70px);opacity:.45;z-index:-1;pointer-events:none;animation:drift 18s ease-in-out infinite alternate}
+.o1{width:280px;height:280px;background:#ff6b9d;top:-60px;left:-60px}
+.o2{width:320px;height:320px;background:#b57bff;top:35%;right:-110px;animation-delay:-6s}
+.o3{width:260px;height:260px;background:#ffb36b;bottom:-70px;left:25%;animation-delay:-12s}
+@keyframes drift{to{transform:translate(50px,70px) scale(1.25)}}
+h1 em{background-size:200% auto;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.frame::before{content:"";position:absolute;inset:-16px;border-radius:210px 210px 40px 40px;border:2px dashed var(--a);opacity:.55;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.04);opacity:.15}}
+.sp{position:absolute;pointer-events:none;animation:tw 2.4s ease-in-out infinite}
+@keyframes tw{0%,100%{transform:scale(.4) rotate(0);opacity:.2}50%{transform:scale(1.2) rotate(30deg);opacity:1}}
+.card{transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 20px 50px #ff6b9d33;border-color:var(--a)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffff77,transparent);transform:skewX(-20deg);animation:gl 3.2s infinite}
+@keyframes gl{60%,100%{left:130%}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s}
+.rv.in{opacity:1;transform:none}
+.g{background:#fff;padding:8px 8px 28px;border:0;border-radius:6px;box-shadow:0 10px 26px #0003}
+.g:nth-child(odd){transform:rotate(-3deg)}
+.g:nth-child(even){transform:rotate(2.5deg)}
+.g:hover{transform:rotate(0) scale(1.08);z-index:2}
+.g .ph{border-radius:3px;background-color:#fdeef3;color:#b88}
+.mq{overflow:hidden;white-space:nowrap;padding:14px 0;border-block:1px solid var(--line);margin:4px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq div{display:inline-block;animation:mq 30s linear infinite;color:var(--a);font-weight:600;letter-spacing:.04em}
+@keyframes mq{to{transform:translateX(-50%)}}
+.cd b{background:linear-gradient(160deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;background:linear-gradient(160deg,#ff6b9d,#b57bff 60%,#ffb36b);color:#fff;padding:20px;cursor:pointer;transition:opacity .9s,transform .9s}
+#intro.out{opacity:0;transform:scale(1.15);pointer-events:none}
+#intro h3{font-size:1.5rem;margin-top:10px;text-shadow:0 2px 12px #0004;transition:opacity .3s}
+#intro p{opacity:.9;animation:bl 1.6s infinite}
+@keyframes bl{50%{opacity:.35}}
+.gift{font-size:110px;line-height:1.2;display:inline-block;animation:shake 1.6s infinite;filter:drop-shadow(0 12px 30px #0006)}
+@keyframes shake{0%,60%,100%{transform:rotate(0)}65%{transform:rotate(-10deg) scale(1.06)}75%{transform:rotate(10deg) scale(1.06)}85%{transform:rotate(-6deg)}}
+#intro.open .gift{animation:pop .9s forwards}
+#intro.open h3,#intro.open p{opacity:0;animation:none}
+@keyframes pop{40%{transform:scale(1.5)}100%{transform:scale(7);opacity:0}}
+.sur{position:absolute;font-size:clamp(2.4rem,10vw,4.5rem);font-weight:700;line-height:1.4;opacity:0;transform:scale(.3);text-shadow:0 4px 24px #0005}
+.sur small{display:block;font-size:1.1rem;font-weight:400}
+#intro.open .sur{animation:sur 1.2s .4s forwards}
+@keyframes sur{40%{opacity:1;transform:scale(1.18)}100%{opacity:1;transform:scale(1)}}
+.cf{position:fixed;top:-20px;width:10px;height:14px;z-index:101;pointer-events:none;animation:cfall linear forwards}
+@keyframes cfall{to{transform:translateY(112vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){#intro.open .sur{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<div id="intro"><div><div class="gift">🎁</div><h3>មានអំណោយមួយសម្រាប់ ជូ លីន</h3><p>ចុចដើម្បីបើក ✨</p></div><div class="sur">ស៊ូប្រាយ! 🎉<small>ជូ លីន ជោគជ័យឆ្នាំ ២០២៧ 💖</small></div></div>
+<div class="wrap">
+<nav><b>Her Year ✨</b><button class="tg" id="theme">🌙 / ☀️</button></nav>
+
+<div class="hero">
+  <div>
+    <span class="tag">ឆ្នាំប្រឡង ២០២៧ 🎓</span>
+    <h1>ជំរាបសួរ <em contenteditable="true" spellcheck="false" id="nm">ជូ លីន</em></h1>
+    <p class="sub">ទំព័រតូចមួយនេះបង្កើតឡើងដើម្បីលើកទឹកចិត្តនារីពូកែ។ នារីពូកែឆ្លាត ខំប្រឹង ហើយអាចធ្វើបានគ្រប់យ៉ាង ។ ឆ្នាំនេះជាឆ្នាំរបស់នារីពូកែ! 🌸</p>
+    <p style="margin-top:20px"><button class="btn" id="burst">ផ្ញើកម្លាំងចិត្ត 💖</button></p>
+  </div>
+  <div class="frame"><div class="ph" id="hero" data-k="hero"><span>📷<br>ចុចដើម្បីដាក់រូបថត</span></div></div>
+</div>
+
+<div class="mq"><div id="mqt"></div></div>
+
+<section>
+  <h2>⏳ រាប់ថយក្រោយទៅថ្ងៃប្រឡង</h2>
+  <div class="card">
+    <label class="sub">ជ្រើសរើសថ្ងៃប្រឡង៖ <input type="date" id="exam" value="2027-08-01"></label>
+    <div class="cd"><div><b id="d">0</b><small>ថ្ងៃ</small></div><div><b id="h">0</b><small>ម៉ោង</small></div><div><b id="m">0</b><small>នាទី</small></div><div><b id="s">0</b><small>វិនាទី</small></div></div>
+    <p class="sub" id="cdmsg" style="text-align:center"></p>
+  </div>
+</section>
+
+<section class="two">
+  <div class="card">
+    <h2>💌 សារពេលនេះ</h2>
+    <div class="quote" id="q">ចុចប៊ូតុងខាងក្រោម ដើម្បីទទួលសារថ្មី</div>
+    <p style="text-align:center"><button class="btn" id="nq">សារថ្មី ✨</button></p>
+  </div>
+  <div class="card">
+    <h2>✅ គោលដៅថ្ងៃនេះ</h2>
+    <ul class="todo" id="todo"></ul>
+    <div class="bar"><div id="pb"></div></div>
+    <p class="sub" id="pt" style="text-align:center;margin-top:6px"></p>
+  </div>
+</section>
+
+<section>
+  <h2>📸 ខណៈពេលស្រស់ស្អាត</h2>
+  <p class="sub">ចុចលើប្រអប់នីមួយៗ ដើម្បីដាក់រូបថត</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer>បង្កើតដោយក្តីគោរព និងកម្លាំងចិត្ត · សូមឱ្យ ជូ លីន ជោគជ័យ ២០២៧ 🌷</footer>
+</div>
+<input type="file" accept="image/*" id="file" hidden>
+<script>
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+// theme
+$('theme').onclick=()=>{const r=document.documentElement;const dark=getComputedStyle(r).getPropertyValue('--bg').trim()==='#150d17';r.dataset.theme=dark?'light':'dark'};
+// photos
+let target=null;const file=$('file');
+function setPh(el,url){el.style.backgroundImage='url("'+url+'")';el.classList.add('has')}
+function bind(el){el.onclick=()=>{target=el;file.click()};}
+file.onchange=()=>{const f=file.files[0];if(!f||!target)return;const r=new FileReader();const el=target;r.onload=()=>{setPh(el,r.result)};r.readAsDataURL(f);file.value=''};
+bind($('hero'));
+for(let i=0;i<6;i++){const g=document.createElement('div');g.className='g';g.innerHTML='<div class="ph"><span>＋</span></div>';$('grid').append(g);bind(g.firstChild)}
+// name
+$('nm').textContent=store.get('nm')||$('nm').textContent;
+$('nm').oninput=()=>store.set('nm',$('nm').textContent);
+// countdown
+const ex=$('exam');ex.value=store.get('exam')||ex.value;ex.onchange=()=>{store.set('exam',ex.value);tick()};
+function tick(){const t=new Date(ex.value+'T00:00:00')-new Date();if(isNaN(t))return;
+if(t<=0){['d','h','m','s'].forEach(i=>$(i).textContent=0);$('cdmsg').textContent='ដល់ពេលភ្លឺចែងចាំងហើយ! 🌟';return}
+$('d').textContent=Math.floor(t/864e5);$('h').textContent=Math.floor(t/36e5)%24;$('m').textContent=Math.floor(t/6e4)%60;$('s').textContent=Math.floor(t/1e3)%60;
+$('cdmsg').textContent='រាល់ថ្ងៃដែលនារីពូកែខំរៀន គឺជិតទៅដល់ជោគជ័យមួយជំហានទៀត 💪'}
+setInterval(tick,1000);tick();
+// quotes
+const Q=['នារីពូកែមិនចាំបាច់ល្អឥតខ្ចោះទេ គ្រាន់តែបន្តមួយជំហានម្តងៗ ក៏ល្មមហើយ 🌱','ការខិតខំថ្ងៃនេះ គឺជាស្នាមញញឹមរបស់នារីពូកែនៅថ្ងៃប្រកាសលទ្ធផល 😊','សម្រាកបានដែរ តែកុំបោះបង់ ។ នារីពូកែខ្លាំងជាងអ្វីដែលខ្លួនឯងគិត 💫','សំណួរពិបាកៗ គឺជាឱកាសបង្ហាញថានារីពូកែអស្ចារ្យប៉ុណ្ណា 📚','ដកដង្ហើមវែងៗ ញញឹមបន្តិច ហើយចាប់ផ្តើមម្តងទៀត 🌸','គ្រប់ពេលអាននិងសរសេរ គឺជាការវិនិយោគលើអនាគតរបស់នារីពូកែ ✨','មានមនុស្សជឿជាក់លើនារីពូកែ ហើយសំខាន់ជាងគេ គឺត្រូវជឿលើខ្លួនឯង 💖','ការគេងគ្រប់គ្រាន់ និងញ៉ាំអាហារល្អ ក៏ជាផ្នែកមួយនៃការរៀនពូកែដែរ 🍎'];
+let qi=-1;function nq(){let n;do{n=Math.floor(Math.random()*Q.length)}while(n===qi);qi=n;$('q').textContent=Q[n]}
+$('nq').onclick=nq;nq();
+// todo
+const T=['អានមេរៀនគណិតវិទ្យា ១ម៉ោង','ធ្វើលំហាត់ពីមុនៗ','ទន្ទេញពាក្យវិទ្យាសាស្ត្រ','ផឹកទឹកឱ្យគ្រប់ និងដើរលេងបន្តិច','គេងមុនម៉ោង ១០ យប់'];
+let done=[];try{done=JSON.parse(store.get('done')||'[]')}catch(e){}
+function draw(){$('todo').innerHTML='';T.forEach((t,i)=>{const li=document.createElement('li');if(done.includes(i))li.className='d';li.innerHTML='<i>✓</i><span>'+t+'</span>';li.onclick=()=>{done=done.includes(i)?done.filter(x=>x!==i):[...done,i];store.set('done',JSON.stringify(done));draw();if(done.length===T.length)burst()};$('todo').append(li)});
+const p=Math.round(done.length/T.length*100);$('pb').style.width=p+'%';$('pt').textContent=p===100?'ពូកែណាស់! 🎉':'ដំណើរការ '+p+'%'}
+draw();
+// hearts
+function burst(){const e=['💖','🌸','✨','🌷','💫','🎓'];for(let i=0;i<22;i++){const s=document.createElement('span');s.className='fl';s.textContent=e[i%e.length];s.style.left=Math.random()*100+'vw';s.style.fontSize=16+Math.random()*22+'px';s.style.animationDuration=3+Math.random()*3+'s';document.body.append(s);setTimeout(()=>s.remove(),6500)}}
+$('burst').onclick=burst;
+// polish
+const words='✨ ជឿជាក់លើខ្លួនឯង ✨ ខិតខំរៀន ✨ ជោគជ័យ ២០២៧ ✨ នារីពូកែអាចធ្វើបាន ✨ ស្រស់ស្អាត និងឆ្លាត ✨ ឆ្ពោះទៅមុខ ';
+$('mqt').textContent=words.repeat(8);
+const fr=document.querySelector('.frame');
+[['-14px','8%'],['-10px','60%'],['88%','-12px'],['92%','45%'],['78%','96%'],['10%','100%']].forEach((p,i)=>{const s=document.createElement('span');s.className='sp';s.textContent=i%2?'✨':'💖';s.style.left=p[0];s.style.top=p[1];s.style.animationDelay=i*.4+'s';s.style.fontSize=(14+i*2)+'px';fr.append(s)});
+document.querySelectorAll('section,.hero').forEach(e=>e.classList.add('rv'));
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+document.addEventListener('click',e=>{if(e.target.closest('.ph,button,input,li'))return;const s=document.createElement('span');s.className='fl';s.textContent='✨';s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';s.style.bottom='auto';s.style.animationDuration='1.6s';document.body.append(s);setTimeout(()=>s.remove(),1700)});
+// surprise intro
+const intro=$('intro');let opened=false;document.body.style.overflow='hidden';
+function confetti(){const c=['#ff6b9d','#b57bff','#ffb36b','#fff','#ffd93d','#6bd5ff'];for(let i=0;i<90;i++){const d=document.createElement('i');d.className='cf';d.style.left=Math.random()*100+'vw';d.style.background=c[i%c.length];d.style.borderRadius=i%3?'2px':'50%';d.style.animationDuration=2+Math.random()*2.5+'s';d.style.animationDelay=Math.random()*.6+'s';document.body.append(d);setTimeout(()=>d.remove(),5500)}}
+intro.onclick=()=>{if(opened)return;opened=true;intro.classList.add('open');confetti();setTimeout(()=>{intro.classList.add('out');document.body.style.overflow='';burst()},2400);setTimeout(()=>intro.remove(),3500)};
+// language switch (KM / EN)
+var LANG=store.get('lang')||'km',KM={};
+var EN={tag:'Exam Year 2027 🎓',hi:'Hello ',sub:'This little page was made to cheer you on. You are smart, you work hard, and you can do it. This year is your year! 🌸',burst:'Send some cheer 💖',h2:['⏳ Countdown to exam day','💌 A message for now','✅ Today’s goals','📸 Beautiful moments'],lab:'Pick the exam date: ',cd:['Days','Hours','Minutes','Seconds'],nq:'New message ✨',hint:'Tap a box to add a photo',foot:'Made with respect and encouragement · Wishing Chou Lin success in 2027 🌷',ph:'📷<br>Tap to add a photo',ih3:'There is a gift for Chou Lin',ip:'Tap to open ✨',sur:'Surprise! 🎉<small>Chou Lin, good luck in 2027 💖</small>',mq:'✨ Believe in yourself ✨ Keep studying ✨ Success 2027 ✨ You can do it ✨ Beautiful and smart ✨ Keep moving forward ',name:'Chou Lin',title:'Conquer 2027 ✨',done:'Amazing! 🎉',prog:'Progress ',end:'Time to shine! 🌟',keep:'Every day you study brings you one step closer to success 💪'};
+var QE=['You don’t have to be perfect, just keep taking one step at a time 🌱','The effort you put in today becomes your smile on results day 😊','Rest if you need to, but never give up. You are stronger than you think 💫','Hard questions are chances to show how brilliant you are 📚','Take a deep breath, smile a little, and start again 🌸','Every hour of reading and writing is an investment in your future ✨','Others believe in you, and the most important thing is that you believe in yourself 💖','Good sleep and good food are part of studying well too 🍎'];
+var TE=['Study math for 1 hour','Practice past exam papers','Memorize science vocabulary','Drink enough water and take a short walk','Sleep before 10 PM'];
+function setHTML(el,k,v){if(!el)return;if(!(k in KM))KM[k]=el.innerHTML;el.innerHTML=LANG==='en'?v:KM[k]}
+function setNode(n,k,v){if(!n)return;if(!(k in KM))KM[k]=n.nodeValue;n.nodeValue=LANG==='en'?v:KM[k]}
+function tick(){const t=new Date(ex.value+'T00:00:00')-new Date();if(isNaN(t))return;const en=LANG==='en';
+if(t<=0){['d','h','m','s'].forEach(i=>$(i).textContent=0);$('cdmsg').textContent=en?EN.end:'ដល់ពេលភ្លឺចចែងចាំងហើយ! 🌟';return}
+$('d').textContent=Math.floor(t/864e5);$('h').textContent=Math.floor(t/36e5)%24;$('m').textContent=Math.floor(t/6e4)%60;$('s').textContent=Math.floor(t/1e3)%60;
+$('cdmsg').textContent=en?EN.keep:'រាល់ថ្ងៃដែលនារីពូកែខំរៀន គឺជិតទៅដល់ជោគជ័យមួយជំហានទៀត 💪'}
+function nq(){const A=(LANG==='en'&&QE)?QE:Q;let n;do{n=Math.floor(Math.random()*A.length)}while(n===qi);qi=n;$('q').textContent=A[n]}
+function draw(){const A=(LANG==='en'&&TE)?TE:T;$('todo').innerHTML='';A.forEach((t,i)=>{const li=document.createElement('li');if(done.includes(i))li.className='d';li.innerHTML='<i>✓</i><span>'+t+'</span>';li.onclick=()=>{done=done.includes(i)?done.filter(x=>x!==i):[...done,i];store.set('done',JSON.stringify(done));draw();if(done.length===A.length)burst()};$('todo').append(li)});
+const p=Math.round(done.length/A.length*100);$('pb').style.width=p+'%';$('pt').textContent=p===100?(LANG==='en'?EN.done:'ពូកែណាស់! 🎉'):(LANG==='en'?EN.prog:'ដំណើរការ ')+p+'%'}
+function applyLang(){const en=LANG==='en',q=s=>document.querySelector(s);
+document.documentElement.lang=en?'en':'km';if(!KM.title)KM.title=document.title;document.title=en?EN.title:KM.title;
+setHTML(q('.tag'),'tag',EN.tag);setNode(q('h1').firstChild,'hi',EN.hi);setHTML(q('.hero p.sub'),'sub',EN.sub);setHTML($('burst'),'burst',EN.burst);
+document.querySelectorAll('h2').forEach((h,i)=>setHTML(h,'h2'+i,EN.h2[i]));
+setNode(q('label.sub').firstChild,'lab',EN.lab);document.querySelectorAll('.cd small').forEach((s,i)=>setHTML(s,'cd'+i,EN.cd[i]));
+setHTML($('nq'),'nq',EN.nq);setHTML(document.querySelectorAll('section')[2].querySelector('p.sub'),'hint',EN.hint);setHTML(q('footer'),'foot',EN.foot);setHTML(q('#hero span'),'ph',EN.ph);
+setHTML(q('#intro h3'),'ih3',EN.ih3);setHTML(q('#intro p'),'ip',EN.ip);setHTML(q('.sur'),'sur',EN.sur);
+$('mqt').textContent=(en?EN.mq:words).repeat(8);
+if(!store.get('nm')){if(!('nm' in KM))KM.nm=$('nm').textContent;$('nm').textContent=en?EN.name:KM.nm}
+if(qi>=0)$('q').textContent=(en?QE:Q)[qi];draw();tick();LB.textContent=en?'ខ្មែរ':'EN';store.set('lang',LANG)}
+const LB=document.createElement('button');LB.className='tg';LB.id='lang';
+const wrap=document.createElement('span');wrap.style.cssText='display:flex;gap:8px';const tb=$('theme');tb.replaceWith(wrap);wrap.append(LB,tb);
+LB.onclick=()=>{LANG=LANG==='en'?'km':'en';applyLang()};
+$('nq').onclick=nq;applyLang();
+// study schedule page (#schedule)
+(()=>{const st=document.createElement('style');st.textContent=`#sched{display:none;padding:12px 0 48px}body.sv #sched{display:block}body.sv .hero,body.sv .mq,body.sv section,body.sv footer{display:none}#sched .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}#sched input,#sched select{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:18px}.day h4{margin-bottom:8px;font-size:1.1rem;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}.it{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;margin-top:6px;border-radius:14px;background:linear-gradient(160deg,#ff6b9d1f,#b57bff1f);font-size:.92rem}.it small{display:block;color:var(--mute)}.it button{background:none;color:var(--mute);font-size:1rem}.empty{color:var(--mute);font-size:.9rem}.ghost{background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 16px}.err{color:#e5484d;min-height:1.5em;margin-top:8px}`;document.head.append(st)})();
+var SC={km:{title:'📅 រៀបចំកាលវិភាគរៀន',sub:'កំណត់ម៉ោងរៀនប្រចាំសប្តាហ៍ ដើម្បីត្រៀមខ្លួនប្រឡង ២០២៧',subj:'មុខវិជ្ជា (ជ្រើស ឬវាយខ្លួនឯង)',add:'បន្ថែម ➕',sample:'✨ បង្កើតកាលវិភាគគំរូ',clear:'លុបទាំងអស់',back:'← ត្រឡប់ទៅទំព័រដើម',go:'រៀបចំកាលវិភាគរៀន 📅',empty:'គ្មានម៉ោងរៀន',err:'សូមបញ្ចូលមុខវិជ្ជា និងម៉ោងចប់ត្រូវធំជាងម៉ោងចាប់ផ្តើម',total:'សរុបសប្តាហ៍នេះ៖ ',h:' ម៉ោង',n:' មេរៀន',del:'លុប'},en:{title:'📅 Plan your study schedule',sub:'Set your weekly study hours so you are well prepared for the 2027 exams',subj:'Subject (pick one or type your own)',add:'Add ➕',sample:'✨ Create a sample plan',clear:'Clear all',back:'← Back to home',go:'Plan study schedule 📅',empty:'No study sessions',err:'Please enter a subject, and make the end time later than the start time',total:'This week: ',h:' h',n:' sessions',del:'Delete'}};
+var DAYS={km:['ច័ន្ទ','អង្គារ','ពុធ','ព្រហស្បតិ៍','សុក្រ','សៅរ៍','អាទិត្យ'],en:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday']};
+var SUBJ={km:['ភាសាខ្មែរ','គណិតវិទ្យា','រូបវិទ្យា','គីមីវិទ្យា','ជីវវិទ្យា','ផែនដីវិទ្យា','ប្រវត្តិវិទ្យា','ភូមិវិទ្យា','សីលធម៌-ពលរដ្ឋវិជ្ជា','ភាសាអង់គ្លេស'],en:['Khmer','Mathematics','Physics','Chemistry','Biology','Earth Science','History','Geography','Moral-Civics','English']};
+var SCH=[];try{SCH=JSON.parse(store.get('sched')||'[]')}catch(e){}
+function saveS(){store.set('sched',JSON.stringify(SCH))}
+const sv=document.createElement('div');sv.id='sched';
+sv.innerHTML='<h2 id="sT"></h2><p class="sub" id="sSub"></p><div class="card" style="margin-top:14px"><div class="row"><input id="fSub" list="subjL" autocomplete="off"><datalist id="subjL"></datalist><select id="fDay"></select><input id="fS" type="time" value="19:00" aria-label="start"><input id="fE" type="time" value="20:00" aria-label="end"></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><button class="btn" id="fAdd"></button><button class="ghost" id="fSample"></button><button class="ghost" id="fClear"></button><button class="ghost" id="fBack"></button></div><div class="err" id="fErr"></div><div class="sub" id="fStat"></div></div><div class="days" id="week"></div>';
+document.querySelector('nav').after(sv);
+const goB=document.createElement('button');goB.className='btn';goB.style.cssText='margin:10px 0 0 10px';$('burst').parentNode.append(goB);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function renderSched(){const L=LANG==='en'?'en':'km',t=SC[L];
+goB.textContent=t.go;$('sT').textContent=t.title;$('sSub').textContent=t.sub;$('fSub').placeholder=t.subj;$('fAdd').textContent=t.add;$('fSample').textContent=t.sample;$('fClear').textContent=t.clear;$('fBack').textContent=t.back;
+const cur=$('fDay').value||'0';$('fDay').innerHTML=DAYS[L].map((d,i)=>'<option value="'+i+'">'+d+'</option>').join('');$('fDay').value=cur;
+$('subjL').innerHTML=SUBJ[L].map(s=>'<option value="'+s+'">').join('');
+let mins=0;const nm=it=>it.k!==undefined?SUBJ[L][it.k]:it.sub;const toM=x=>{const p=x.split(':');return +p[0]*60+ +p[1]};
+$('week').innerHTML=DAYS[L].map((d,i)=>{const its=SCH.filter(x=>x.day===i).sort((a,b)=>a.s<b.s?-1:1);its.forEach(x=>mins+=toM(x.e)-toM(x.s));
+return '<div class="card day"><h4>'+d+'</h4>'+(its.length?its.map(x=>'<div class="it"><div>'+esc(nm(x))+'<small>'+x.s+' – '+x.e+'</small></div><button data-id="'+x.id+'" aria-label="'+t.del+'">✕</button></div>').join(''):'<div class="empty">'+t.empty+'</div>')+'</div>'}).join('');
+$('fStat').textContent=t.total+(mins/60).toFixed(1).replace('.0','')+t.h+' · '+SCH.length+t.n}
+$('fAdd').onclick=()=>{const L=LANG==='en'?'en':'km',name=$('fSub').value.trim(),s=$('fS').value,e=$('fE').value;
+if(!name||!s||!e||e<=s){$('fErr').textContent=SC[L].err;return}$('fErr').textContent='';
+let k=SUBJ.km.indexOf(name);if(k<0)k=SUBJ.en.findIndex(x=>x.toLowerCase()===name.toLowerCase());
+const it={id:Date.now()+'-'+Math.floor(Math.random()*1e4),day:+$('fDay').value,s:s,e:e};if(k>-1)it.k=k;else it.sub=name;SCH.push(it);saveS();$('fSub').value='';renderSched()};
+$('week').onclick=ev=>{const b=ev.target.closest('button[data-id]');if(!b)return;SCH=SCH.filter(x=>x.id!==b.dataset.id);saveS();renderSched()};
+$('fSample').onclick=()=>{const P=[[0,1,'19:00','20:30'],[1,0,'19:00','20:00'],[2,2,'19:00','20:30'],[3,3,'19:00','20:30'],[4,9,'19:00','20:00'],[5,4,'08:00','10:00'],[5,5,'14:00','15:30'],[6,6,'09:00','10:30']];
+SCH=P.map((p,i)=>({id:'s'+i+Date.now(),day:p[0],k:p[1],s:p[2],e:p[3]}));saveS();$('fErr').textContent='';renderSched()};
+$('fClear').onclick=()=>{SCH=[];saveS();renderSched()};
+goB.onclick=()=>{location.hash='schedule'};$('fBack').onclick=()=>{location.hash='home'};
+function route(){const on=location.hash==='#schedule';document.body.classList.toggle('sv',on);if(on)window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+const _al=applyLang;applyLang=function(){_al();renderSched()};
+renderSched();route();
+// home buttons
+(()=>{const s=document.createElement('style');s.textContent='nav{gap:8px;flex-wrap:wrap}nav b{cursor:pointer}#homeB{display:none}body.sv #homeB{display:inline-block}#homeB:hover,#fBack:hover{border-color:var(--a)}';document.head.append(s)})();
+const homeB=document.createElement('button');homeB.className='tg';homeB.id='homeB';wrap.prepend(homeB);
+homeB.onclick=()=>{location.hash='home'};
+document.querySelector('nav b').onclick=()=>{if(location.hash==='#schedule')location.hash='home';else window.scrollTo({top:0,behavior:'smooth'})};
+const _rs=renderSched;renderSched=function(){_rs();homeB.textContent=LANG==='en'?'🏠 Home':'🏠 ទំព័រដើម'};
+window.addEventListener('hashchange',()=>window.scrollTo(0,0));
+renderSched();
+// study tracker page (#tracker)
+(()=>{const s=document.createElement('style');s.textContent=`#trk{display:none;padding:12px 0 48px}body.tv #trk{display:block}body.tv .hero,body.tv .mq,body.tv section,body.tv footer{display:none}body.tv #homeB{display:inline-block}#trk .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}#trk input{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:18px 0}.stat{text-align:center;padding:16px 8px}.stat b{display:block;font-size:1.5rem;background:linear-gradient(160deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}.stat small{color:var(--mute)}.gap{margin-top:16px}.tm{font-size:2.8rem;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}.bars{display:flex;gap:8px;align-items:flex-end;margin-top:12px}.bc{flex:1;text-align:center;font-size:.8rem;color:var(--mute)}.bw{height:120px;display:flex;align-items:flex-end}.bf{width:100%;min-height:3px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--a),var(--b));transition:height .6s}.bc.t .bf{box-shadow:0 0 14px var(--a)}.bc.t{color:var(--a);font-weight:700}.sr{display:grid;grid-template-columns:110px 1fr auto;gap:10px;align-items:center;margin-top:10px;font-size:.92rem}.sr .bar{margin:0}.hr{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:.92rem}.hr small{color:var(--mute);display:block}.hr button{background:none;color:var(--mute)}`;document.head.append(s)})();
+var TK={km:{title:'📈 តាមដានការរៀន',sub:'កត់ត្រារាល់ម៉ោងរៀន ដើម្បីមើលវឹឌ្ឍនភាព និងរក្សាទម្លាប់ល្អរហូតដល់ថ្ងៃប្រឡង',today:'ថ្ងៃនេះ',week:'សប្តាហ៍នេះ',streak:'រៀនជាប់គ្នា',total:'សរុប',dd:' ថ្ងៃ',goal:'🎯 គោលដៅប្រចាំសប្តាហ៍ (ម៉ោង)',timer:'⏱ កម្មវិធីរាប់ម៉ោង',start:'ចាប់ផ្តើម',pause:'ផ្អាក',resume:'បន្ត',save:'រក្សាទុក',reset:'កំណត់ឡើងវិញ',log:'✍️ កត់ត្រាការរៀន',subj:'មុខវិជ្ជា',min:'នាទី',add:'បន្ថែម ➕',err:'សូមបញ្ចូលមុខវិជ្ជា និងចំនួននាទីឱ្យត្រឹមត្រូវ',errT:'ត្រូវរាប់យ៉ាងតិច ១ នាទីសិន',chart:'📊 ម៉ោងរៀនក្នុងសប្តាហ៍នេះ (ម៉ោង)',by:'📚 តាមមុខវិជ្ជា',hist:'🕒 ប្រវត្តិថ្មីៗ',empty:'មិនទាន់មានទិន្នន័យ',clear:'លុបទាំងអស់',go:'តាមដានការរៀន 📈',del:'លុប',hu:' ម៉ោង',mu:' នាទី',goalOk:'ស្រាប់តែបានដល់គោលដៅហើយ! 🎉'},en:{title:'📈 Track your studying',sub:'Log every study hour to see your progress and keep a good habit going until exam day',today:'Today',week:'This week',streak:'Study streak',total:'Total',dd:' days',goal:'🎯 Weekly goal (hours)',timer:'⏱ Study timer',start:'Start',pause:'Pause',resume:'Resume',save:'Save',reset:'Reset',log:'✍️ Log your study',subj:'Subject',min:'Minutes',add:'Add ➕',err:'Please enter a subject and a valid number of minutes',errT:'Time at least 1 minute first',chart:'📊 Study hours this week (hours)',by:'📚 By subject',hist:'🕒 Recent history',empty:'No data yet',clear:'Clear all',go:'Track studying 📈',del:'Delete',hu:' h',mu:' min',goalOk:'Weekly goal reached! 🎉'}};
+var TRK=[];try{TRK=JSON.parse(store.get('trk')||'[]')}catch(e){}
+var GOAL=+store.get('trkgoal')||10,tSec=0,tAt=0,tRun=null;
+function saveT(){store.set('trk',JSON.stringify(TRK))}
+function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+const trk=document.createElement('div');trk.id='trk';
+trk.innerHTML='<h2 id="kT"></h2><p class="sub" id="kSub"></p><div class="stats" id="kStats"></div><div class="card"><b id="kG"></b><div class="row" style="grid-template-columns:90px 1fr;align-items:center"><input id="gIn" type="number" min="1" max="100"><div><div class="bar" style="margin:0"><div id="gBar"></div></div><small class="sub" id="gTxt"></small></div></div></div><div class="card gap"><b id="kTm"></b><div class="tm" id="tDisp">00:00</div><div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px"><button class="btn" id="tGo"></button><button class="ghost" id="tSave"></button><button class="ghost" id="tReset"></button></div></div><div class="card gap"><b id="kL"></b><div class="row"><input id="tSub" list="subjL" autocomplete="off"><input id="tMin" type="number" min="1" max="1440"><input id="tDate" type="date"></div><div style="margin-top:12px"><button class="btn" id="tAdd"></button></div><div class="err" id="tErr"></div></div><div class="card gap"><b id="kC"></b><div class="bars" id="kBars"></div></div><div class="card gap"><b id="kB"></b><div id="kSubj"></div></div><div class="card gap"><b id="kH"></b><div id="kHist"></div><div style="margin-top:12px"><button class="ghost" id="kClr"></button></div></div>';
+$('sched').after(trk);$('tDate').value=ymd(new Date());
+const goT=document.createElement('button');goT.className='btn';goT.style.cssText='margin:10px 0 0 10px';$('burst').parentNode.append(goT);goT.onclick=()=>{location.hash='tracker'};
+function fm(m){const t=TK[LANG==='en'?'en':'km'],h=Math.floor(m/60),r=m%60;return h&&r?h+t.hu+' '+r+t.mu:h?h+t.hu:r+t.mu}
+function hh(m){return (m/60).toFixed(1).replace('.0','')}
+function tShow(){const s=tSec,h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=s%60,p=n=>String(n).padStart(2,'0');$('tDisp').textContent=(h?h+':':'')+p(m)+':'+p(x)}
+function renderTrk(){const L=LANG==='en'?'en':'km',t=TK[L],now=new Date(),td=ymd(now),dow=(now.getDay()+6)%7;
+$('kT').textContent=t.title;$('kSub').textContent=t.sub;goT.textContent=t.go;$('kG').textContent=t.goal;$('kTm').textContent=t.timer;$('kL').textContent=t.log;$('kC').textContent=t.chart;$('kB').textContent=t.by;$('kH').textContent=t.hist;
+$('tGo').textContent=tRun?t.pause:(tSec?t.resume:t.start);$('tSave').textContent=t.save;$('tReset').textContent=t.reset;$('tSub').placeholder=t.subj;$('tMin').placeholder=t.min;$('tAdd').textContent=t.add;$('kClr').textContent=t.clear;$('gIn').value=GOAL;
+const names=(x)=>x.k!==undefined?SUBJ[L][x.k]:x.sub;
+const byDay={};let tot=0;TRK.forEach(x=>{byDay[x.d]=(byDay[x.d]||0)+x.m;tot+=x.m});
+const days=[];for(let i=0;i<7;i++){const d=new Date(now);d.setDate(now.getDate()-dow+i);days.push(ymd(d))}
+const wk=days.reduce((a,d)=>a+(byDay[d]||0),0);
+let st=0;const c=new Date(now);if(!byDay[td])c.setDate(c.getDate()-1);while(byDay[ymd(c)]){st++;c.setDate(c.getDate()-1)}
+$('kStats').innerHTML=[[t.today,fm(byDay[td]||0)],[t.week,fm(wk)],[t.streak,st+t.dd],[t.total,fm(tot)]].map(a=>'<div class="card stat"><b>'+a[1]+'</b><small>'+a[0]+'</small></div>').join('');
+const gp=Math.min(100,Math.round(wk/(GOAL*60)*100));$('gBar').style.width=gp+'%';$('gTxt').textContent=wk>=GOAL*60?t.goalOk:fm(wk)+' / '+GOAL+t.hu+' ('+gp+'%)';
+const mx=Math.max(60,...days.map(d=>byDay[d]||0));
+$('kBars').innerHTML=days.map((d,i)=>'<div class="bc'+(d===td?' t':'')+'"><div>'+(byDay[d]?hh(byDay[d]):'')+'</div><div class="bw"><div class="bf" style="height:'+Math.round((byDay[d]||0)/mx*100)+'%"></div></div><div>'+(L==='en'?DAYS.en[i].slice(0,3):DAYS.km[i])+'</div></div>').join('');
+const sm={};TRK.forEach(x=>{const k=x.k!==undefined?'k'+x.k:'c'+String(x.sub).toLowerCase();sm[k]=sm[k]||{n:names(x),m:0};sm[k].m+=x.m});
+const sl=Object.values(sm).sort((a,b)=>b.m-a.m).slice(0,6),sx=sl.length?sl[0].m:1;
+$('kSubj').innerHTML=sl.length?sl.map(s=>'<div class="sr"><span>'+esc(s.n)+'</span><div class="bar"><div style="width:'+Math.round(s.m/sx*100)+'%"></div></div><small>'+fm(s.m)+'</small></div>').join(''):'<div class="empty">'+t.empty+'</div>';
+const hl=TRK.slice().reverse().sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0).slice(0,12);
+$('kHist').innerHTML=hl.length?hl.map(x=>'<div class="hr"><div>'+esc(names(x))+'<small>'+x.d+'</small></div><div>'+fm(x.m)+' <button data-id="'+x.id+'" aria-label="'+t.del+'">✕</button></div></div>').join(''):'<div class="empty">'+t.empty+'</div>'}
+function addT(name,m,d){let k=SUBJ.km.indexOf(name);if(k<0)k=SUBJ.en.findIndex(x=>x.toLowerCase()===name.toLowerCase());const it={id:Date.now()+'-'+Math.floor(Math.random()*1e4),d:d||ymd(new Date()),m:m};if(k>-1)it.k=k;else it.sub=name;TRK.push(it);saveT();renderTrk()}
+$('tAdd').onclick=()=>{const t=TK[LANG==='en'?'en':'km'],n=$('tSub').value.trim(),m=Math.round(+$('tMin').value);if(!n||!(m>=1&&m<=1440)||!$('tDate').value){$('tErr').textContent=t.err;return}$('tErr').textContent='';addT(n,m,$('tDate').value);$('tMin').value=''};
+$('tGo').onclick=()=>{if(tRun){clearInterval(tRun);tRun=null}else{tAt=Date.now()-tSec*1000;tRun=setInterval(()=>{tSec=Math.floor((Date.now()-tAt)/1000);tShow()},500)}renderTrk()};
+$('tReset').onclick=()=>{clearInterval(tRun);tRun=null;tSec=0;tShow();renderTrk()};
+$('tSave').onclick=()=>{const t=TK[LANG==='en'?'en':'km'],n=$('tSub').value.trim(),m=Math.round(tSec/60);if(!n||m<1){$('tErr').textContent=!n?t.err:t.errT;return}$('tErr').textContent='';clearInterval(tRun);tRun=null;tSec=0;tShow();addT(n,m,ymd(new Date()));burst()};
+$('gIn').onchange=()=>{GOAL=Math.max(1,Math.min(100,+$('gIn').value||10));store.set('trkgoal',GOAL);renderTrk()};
+$('kHist').onclick=ev=>{const b=ev.target.closest('button[data-id]');if(!b)return;TRK=TRK.filter(x=>x.id!==b.dataset.id);saveT();renderTrk()};
+$('kClr').onclick=()=>{TRK=[];saveT();renderTrk()};
+function route(){const h=location.hash;document.body.classList.toggle('sv',h==='#schedule');document.body.classList.toggle('tv',h==='#tracker');if(h==='#schedule'||h==='#tracker')window.scrollTo(0,0)}
+const _al2=applyLang;applyLang=function(){_al2();renderTrk()};
+renderTrk();route();
+// modern animations
+(()=>{const st=document.createElement('style');st.textContent=`@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}@keyframes ang{to{--ang:360deg}}.frame::after{content:'';position:absolute;inset:-5px;border-radius:205px 205px 33px 33px;background:conic-gradient(from var(--ang),var(--a),var(--b),var(--c),var(--a));filter:blur(22px);opacity:.75;z-index:-1;animation:ang 6s linear infinite}@keyframes vin{from{opacity:0;transform:translateY(26px) scale(.98);filter:blur(6px)}}@keyframes cin{from{opacity:0;transform:translateY(22px) scale(.94)}}@keyframes flow{to{background-position:200% 0}}.btn,.tag{background-image:linear-gradient(90deg,var(--a),var(--b),var(--a))}body.sv #sched,body.tv #trk,body:not(.sv):not(.tv) .hero{animation:vin .7s cubic-bezier(.2,.8,.2,1)}.days>.card,.stats>.card{animation:cin .6s cubic-bezier(.2,.8,.2,1) both}.days>.card:nth-child(2),.stats>.card:nth-child(2){animation-delay:.06s}.days>.card:nth-child(3),.stats>.card:nth-child(3){animation-delay:.12s}.days>.card:nth-child(4),.stats>.card:nth-child(4){animation-delay:.18s}.days>.card:nth-child(5){animation-delay:.24s}.days>.card:nth-child(6){animation-delay:.3s}.days>.card:nth-child(7){animation-delay:.36s}.btn{background-size:200% 100%;animation:flow 4s linear infinite;translate:var(--mx,0) var(--my,0)}.ghost,.tg{position:relative;overflow:hidden}.rip{position:absolute;border-radius:50%;background:#ffffff88;transform:scale(0);animation:rp .6s ease-out forwards;pointer-events:none}@keyframes rp{to{transform:scale(1);opacity:0}}.tag{background-size:200% 100%;animation:flow 5s linear infinite}.orb{translate:var(--px,0) var(--py,0);transition:translate .6s ease-out}#cg{position:fixed;left:0;top:0;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,#ff6b9d33,#b57bff1a 45%,transparent 70%);pointer-events:none;z-index:-1;will-change:transform}#cv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}#sp{position:fixed;top:0;left:0;height:3px;width:0;z-index:50;background:linear-gradient(90deg,var(--a),var(--b),var(--c));box-shadow:0 0 12px var(--a)}@media (hover:hover){.card{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}.card:hover{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-5px)}}`;document.head.append(st);
+const sp=document.createElement('div');sp.id='sp';document.body.append(sp);
+const upd=()=>{const h=document.documentElement.scrollHeight-innerHeight;sp.style.width=(h>0?scrollY/h*100:0)+'%'};addEventListener('scroll',upd,{passive:true});addEventListener('hashchange',()=>setTimeout(upd,50));
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+// ripple
+document.addEventListener('click',e=>{const b=e.target.closest('.btn,.ghost,.tg');if(!b)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.createElement('span');s.className='rip';s.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';b.append(s);setTimeout(()=>s.remove(),650)});
+// particles canvas
+const cv=document.createElement('canvas');cv.id='cv';document.body.prepend(cv);const cx=cv.getContext('2d');let W,H,mx=-999,my=-999;
+const rs=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};rs();addEventListener('resize',rs);
+const cols=['255,107,157','181,123,255','255,179,107'],P=Array.from({length:Math.min(46,Math.floor(innerWidth/24))},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:1.5+Math.random()*3.5,v:.15+Math.random()*.45,c:cols[i%3],t:Math.random()*6.28,s:.01+Math.random()*.02}));
+function frame(){cx.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.t+=p.s;p.x+=Math.sin(p.t)*.4;const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<120){p.x+=dx/d*(120-d)*.04;p.y+=dy/d*(120-d)*.04}if(p.y<-10){p.y=H+10;p.x=Math.random()*W}const a=.25+.35*Math.sin(p.t*2)**2;const g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);g.addColorStop(0,'rgba('+p.c+','+a+')');g.addColorStop(1,'rgba('+p.c+',0)');cx.fillStyle=g;cx.beginPath();cx.arc(p.x,p.y,p.r*4,0,6.283);cx.fill()}requestAnimationFrame(frame)}frame();
+// cursor glow + parallax orbs + magnetic buttons + 3D tilt
+if(matchMedia('(hover:hover)').matches){const cg=document.createElement('div');cg.id='cg';document.body.prepend(cg);let gx=innerWidth/2,gy=innerHeight/2,tx=gx,ty=gy;
+(function loop(){gx+=(tx-gx)*.1;gy+=(ty-gy)*.1;cg.style.transform='translate3d('+(gx-190)+'px,'+(gy-190)+'px,0)';requestAnimationFrame(loop)})();
+addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY;mx=tx;my=ty;const nx=e.clientX/innerWidth-.5,ny=e.clientY/innerHeight-.5;document.querySelectorAll('.orb').forEach((o,i)=>{o.style.setProperty('--px',(nx*(i+1)*-40)+'px');o.style.setProperty('--py',(ny*(i+1)*-40)+'px')});
+const b=e.target.closest&&e.target.closest('.btn');if(b){const r=b.getBoundingClientRect();b.style.setProperty('--mx',((e.clientX-r.left-r.width/2)*.18)+'px');b.style.setProperty('--my',((e.clientY-r.top-r.height/2)*.28)+'px')}
+const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*7+'deg');c.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*7+'deg')}});
+document.addEventListener('mouseout',e=>{const el=e.target.closest&&e.target.closest('.btn,.card');if(!el||el.contains(e.relatedTarget))return;['--mx','--my','--rx','--ry'].forEach(k=>el.style.removeProperty(k))})}
+})();
+</script>
+</body>
+</html>
