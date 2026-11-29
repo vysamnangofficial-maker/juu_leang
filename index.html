@@ -334,6 +334,14 @@ const b=e.target.closest&&e.target.closest('.btn');if(b){const r=b.getBoundingCl
 const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*7+'deg');c.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*7+'deg')}});
 document.addEventListener('mouseout',e=>{const el=e.target.closest&&e.target.closest('.btn,.card');if(!el||el.contains(e.relatedTarget))return;['--mx','--my','--rx','--ry'].forEach(k=>el.style.removeProperty(k))})}
 })();
+// fix photo upload + remember photos
+(()=>{const s=document.createElement('style');s.textContent='.frame::before,.frame::after,.sp{pointer-events:none}.ph{position:relative;z-index:1}';document.head.append(s)})();
+const PH=[$('hero'),...document.querySelectorAll('#grid .ph')];
+PH.forEach((el,i)=>{const d=store.get('ph'+i);if(d)setPh(el,d)});
+file.onchange=()=>{const f=file.files[0];if(!f||!target)return;const el=target,i=PH.indexOf(el),r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const sc=Math.min(1,1000/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*sc);c.height=Math.round(im.height*sc);c.getContext('2d').drawImage(im,0,0,c.width,c.height);const u=c.toDataURL('image/jpeg',.82);setPh(el,u);if(i>-1)store.set('ph'+i,u)};im.onerror=()=>setPh(el,r.result);im.src=r.result};r.readAsDataURL(f);file.value=''};
+// permanent photos from the site's own /photos folder (hero.jpg, p1.jpg ... p6.jpg; also .png/.webp)
+(()=>{const SL=['hero','p1','p2','p3','p4','p5','p6'],EX=['jpg','png','webp','jpeg'];
+PH.forEach((el,i)=>{let n=0;const next=()=>{if(n>=EX.length)return;const u='photos/'+SL[i]+'.'+EX[n++],im=new Image();im.onload=()=>setPh(el,u);im.onerror=next;im.src=u};next()})})();
 </script>
 </body>
 </html>
